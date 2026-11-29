@@ -2,6 +2,10 @@
 
 SonicDE's System Monitor app, for keeping an eye on running apps, processes and how your computer's resources are being used.
 
+## Unreleased
+
+- Behind the scenes: a small code cleanup.
+
 ## 6.8.2 (2026-11-10)
 
 - The Applications view now works on systems that don't use systemd.

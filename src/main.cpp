@@ -93,7 +93,7 @@ int main(int argc, char **argv)
     aboutData.processCommandLine(parser.get());
     CommandLineArguments::setCommandLineParser(parser);
 
-    auto sessionManager = new SessionManager(&app);
+    new SessionManager(&app);
 
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
