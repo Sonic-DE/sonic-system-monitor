@@ -2,6 +2,10 @@
 
 SonicDE's System Monitor app, for keeping an eye on running apps, processes and how your computer's resources are being used.
 
+## Unreleased
+
+- Behind the scenes: a small code cleanup.
+
 ## 6.8.2 (2026-11-10)
 
 - The Applications view now works on systems that don't use systemd.
@@ -9,11 +13,11 @@ SonicDE's System Monitor app, for keeping an eye on running apps, processes and 
 
 ## 6.8.0 (2026-10-20)
 
-- Behind the scenes: updated to build against SonicDE 6.8.0 and a version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.7.5 (2026-09-12)
 
-- Behind the scenes: version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.7.4 (2026-08-04)
 
