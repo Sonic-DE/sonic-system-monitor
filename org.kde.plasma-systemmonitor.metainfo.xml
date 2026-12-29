@@ -159,6 +159,7 @@ SPDX-License-Identifier: CC0-1.0
   </provides>
   <project_group>KDE</project_group>
   <releases>
+    <release version="6.8.4" date="2026-12-29"/>
     <release version="6.7.4" date="2026-08-04"/>
     <release version="6.7.3" date="2026-07-14"/>
     <release version="6.7.2" date="2026-06-30"/>
